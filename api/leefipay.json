@@ -13,11 +13,11 @@
   "state": {
     "status": "down",
     "since": 1795808473626,
-    "lastCheck": 1795862142885,
-    "lastLatency": 112,
+    "lastCheck": 1795890511505,
+    "lastLatency": 123,
     "lastCode": 403,
     "lastError": "Unexpected status 403 Forbidden",
-    "consecutiveFailures": 4
+    "consecutiveFailures": 5
   },
   "recent": [
     {
@@ -1064,6 +1064,13 @@
       "t": 1795876917840,
       "s": "down",
       "ms": 118
+    },
+    {
+      "t": 1795890511505,
+      "s": "down",
+      "ms": 123,
+      "c": 403,
+      "e": "Unexpected status 403 Forbidden"
     }
   ],
   "daily": [
@@ -1581,18 +1588,18 @@
     },
     {
       "d": "2026-11-28",
-      "n": 2,
-      "down": 2,
+      "n": 3,
+      "down": 3,
       "deg": 0,
-      "sum": 235,
+      "sum": 358,
       "max": 123
     }
   ],
   "uptime": {
     "day": 0,
-    "week": 0.7894736842105263,
-    "month": 0.963302752293578,
-    "quarter": 0.9864406779661017
+    "week": 0.75,
+    "month": 0.9545454545454546,
+    "quarter": 0.9831081081081081
   },
   "latency": {
     "avg": 151,
