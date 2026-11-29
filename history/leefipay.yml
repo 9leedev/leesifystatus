@@ -14,12 +14,12 @@ today:
   sum: 480
   max: 324
 window:
-  d: 2026-11-29T14:42:26.962Z
-  n: 2
-  down: 2
+  d: 2026-11-29T23:27:13.737Z
+  n: 0
+  down: 0
   deg: 0
-  sum: 374
-  max: 324
+  sum: 0
+  max: 0
 responseTime: 50
 code: 403
 error: Unexpected status 403 Forbidden
