@@ -10,7 +10,7 @@
     "branch": "main"
   },
   "overall": "down",
-  "generatedAt": 1795968660023,
+  "generatedAt": 1795992124202,
   "monitors": [
     {
       "id": "leefipay",
@@ -27,11 +27,11 @@
       "state": {
         "status": "down",
         "since": 1795808473626,
-        "lastCheck": 1795968654483,
-        "lastLatency": 324,
+        "lastCheck": 1795992119707,
+        "lastLatency": 50,
         "lastCode": 403,
         "lastError": "Unexpected status 403 Forbidden",
-        "consecutiveFailures": 8
+        "consecutiveFailures": 9
       },
       "recent": [
         {
@@ -510,9 +510,9 @@
           "ms": 106
         },
         {
-          "t": 1795968654483,
+          "t": 1795992119707,
           "s": "down",
-          "ms": 324,
+          "ms": 50,
           "c": 403,
           "e": "Unexpected status 403 Forbidden"
         }
@@ -1040,18 +1040,18 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
-          "down": 2,
+          "n": 3,
+          "down": 3,
           "deg": 0,
-          "sum": 430,
+          "sum": 480,
           "max": 324
         }
       ],
       "uptime": {
         "day": 0,
-        "week": 0.5789473684210527,
-        "month": 0.9259259259259259,
-        "quarter": 0.9732441471571907
+        "week": 0.55,
+        "month": 0.9174311926605505,
+        "quarter": 0.97
       },
       "latency": {
         "avg": 151,
@@ -1075,8 +1075,8 @@
       "state": {
         "status": "up",
         "since": 1790340784254,
-        "lastCheck": 1795968654966,
-        "lastLatency": 357,
+        "lastCheck": 1795992120362,
+        "lastLatency": 150,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -1557,9 +1557,9 @@
           "ms": 150
         },
         {
-          "t": 1795968654966,
+          "t": 1795992120362,
           "s": "up",
-          "ms": 357,
+          "ms": 150,
           "c": 200
         }
       ],
@@ -2086,22 +2086,22 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
+          "n": 3,
           "down": 0,
           "deg": 0,
-          "sum": 507,
+          "sum": 657,
           "max": 357
         }
       ],
       "uptime": {
         "day": 1,
         "week": 1,
-        "month": 0.9814814814814815,
-        "quarter": 0.9933110367892977
+        "month": 0.981651376146789,
+        "quarter": 0.9933333333333333
       },
       "latency": {
-        "avg": 251,
-        "p95": 331,
+        "avg": 250,
+        "p95": 328,
         "min": 130,
         "max": 5638
       }
@@ -2121,8 +2121,8 @@
       "state": {
         "status": "up",
         "since": 1790340784572,
-        "lastCheck": 1795968653870,
-        "lastLatency": 169,
+        "lastCheck": 1795992119263,
+        "lastLatency": 27,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -2603,9 +2603,9 @@
           "ms": 43
         },
         {
-          "t": 1795968653870,
+          "t": 1795992119263,
           "s": "up",
-          "ms": 169,
+          "ms": 27,
           "c": 200
         }
       ],
@@ -3132,10 +3132,10 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
+          "n": 3,
           "down": 0,
           "deg": 0,
-          "sum": 212,
+          "sum": 239,
           "max": 169
         }
       ],
@@ -3146,7 +3146,7 @@
         "quarter": 1
       },
       "latency": {
-        "avg": 199,
+        "avg": 198,
         "p95": 476,
         "min": 22,
         "max": 9131
@@ -3168,8 +3168,8 @@
       "state": {
         "status": "up",
         "since": 1790340784579,
-        "lastCheck": 1795968655705,
-        "lastLatency": 509,
+        "lastCheck": 1795992120647,
+        "lastLatency": 242,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -3650,9 +3650,9 @@
           "ms": 243
         },
         {
-          "t": 1795968655705,
+          "t": 1795992120647,
           "s": "up",
-          "ms": 509,
+          "ms": 242,
           "c": 200
         }
       ],
@@ -4179,21 +4179,21 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
+          "n": 3,
           "down": 0,
           "deg": 0,
-          "sum": 752,
+          "sum": 994,
           "max": 509
         }
       ],
       "uptime": {
         "day": 1,
         "week": 1,
-        "month": 0.9907407407407407,
-        "quarter": 0.9966555183946488
+        "month": 0.9908256880733946,
+        "quarter": 0.9966666666666667
       },
       "latency": {
-        "avg": 435,
+        "avg": 434,
         "p95": 601,
         "min": 216,
         "max": 6761
@@ -4214,8 +4214,8 @@
       "state": {
         "status": "up",
         "since": 1790340786346,
-        "lastCheck": 1795968657277,
-        "lastLatency": 553,
+        "lastCheck": 1795992122525,
+        "lastLatency": 566,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -4696,9 +4696,9 @@
           "ms": 290
         },
         {
-          "t": 1795968657277,
+          "t": 1795992122525,
           "s": "up",
-          "ms": 553,
+          "ms": 566,
           "c": 200
         }
       ],
@@ -5225,18 +5225,18 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
+          "n": 3,
           "down": 0,
           "deg": 0,
-          "sum": 843,
-          "max": 553
+          "sum": 1409,
+          "max": 566
         }
       ],
       "uptime": {
         "day": 1,
         "week": 1,
-        "month": 0.9814814814814815,
-        "quarter": 0.9933110367892977
+        "month": 0.981651376146789,
+        "quarter": 0.9933333333333333
       },
       "latency": {
         "avg": 436,
@@ -5260,8 +5260,8 @@
       "state": {
         "status": "up",
         "since": 1791472396427,
-        "lastCheck": 1795968655467,
-        "lastLatency": 962,
+        "lastCheck": 1795992120126,
+        "lastLatency": 201,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -5742,9 +5742,9 @@
           "ms": 84
         },
         {
-          "t": 1795968655467,
+          "t": 1795992120126,
           "s": "up",
-          "ms": 962,
+          "ms": 201,
           "c": 200
         }
       ],
@@ -6271,10 +6271,10 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
+          "n": 3,
           "down": 0,
           "deg": 0,
-          "sum": 1046,
+          "sum": 1247,
           "max": 962
         }
       ],
@@ -6282,11 +6282,11 @@
         "day": 1,
         "week": 1,
         "month": 1,
-        "quarter": 0.979933110367893
+        "quarter": 0.98
       },
       "latency": {
-        "avg": 162,
-        "p95": 362,
+        "avg": 158,
+        "p95": 353,
         "min": 20,
         "max": 2140
       }
@@ -6306,8 +6306,8 @@
       "state": {
         "status": "up",
         "since": 1790340786693,
-        "lastCheck": 1795968657693,
-        "lastLatency": 616,
+        "lastCheck": 1795992121751,
+        "lastLatency": 612,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -6788,9 +6788,9 @@
           "ms": 467
         },
         {
-          "t": 1795968657693,
+          "t": 1795992121751,
           "s": "up",
-          "ms": 616,
+          "ms": 612,
           "c": 200
         }
       ],
@@ -7317,18 +7317,18 @@
         },
         {
           "d": "2026-11-29",
-          "n": 2,
+          "n": 3,
           "down": 0,
           "deg": 0,
-          "sum": 1083,
+          "sum": 1695,
           "max": 616
         }
       ],
       "uptime": {
         "day": 1,
         "week": 1,
-        "month": 0.9814814814814815,
-        "quarter": 0.9933110367892977
+        "month": 0.981651376146789,
+        "quarter": 0.9933333333333333
       },
       "latency": {
         "avg": 637,
