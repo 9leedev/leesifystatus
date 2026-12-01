@@ -3,24 +3,24 @@ name: LeeFi Pay
 target: https://leefipay.com
 status: down
 since: 2026-11-27T19:41:13.626Z
-lastUpdated: 2026-12-01T05:05:25.960Z
-consecutiveFailures: 12
+lastUpdated: 2026-12-01T23:47:12.770Z
+consecutiveFailures: 13
 consecutiveDegraded: 0
 today:
   d: 2026-12-01
-  n: 1
-  down: 1
+  n: 2
+  down: 2
   deg: 0
-  sum: 135
+  sum: 231
   max: 135
 window:
   d: 2026-12-01T08:02:19.942Z
-  n: 0
-  down: 0
+  n: 1
+  down: 1
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 135
+  sum: 96
+  max: 96
+responseTime: 96
 code: 403
 error: Unexpected status 403 Forbidden
 incident:
@@ -30,5 +30,5 @@ incident:
   reason: Unexpected status 403 Forbidden
   issue: 2
   issueUrl: https://github.com/9leedev/leesifystatus/issues/2
-  lastCommentAt: 1796101525960
+  lastCommentAt: 1796168832770
   lastCommentReason: Unexpected status 403 Forbidden
