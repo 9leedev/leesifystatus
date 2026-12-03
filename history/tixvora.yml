@@ -14,12 +14,12 @@ today:
   sum: 472
   max: 472
 window:
-  d: 2026-12-02T09:41:16.819Z
-  n: 1
-  down: 1
+  d: 2026-12-03T14:03:01.535Z
+  n: 0
+  down: 0
   deg: 0
-  sum: 472
-  max: 472
+  sum: 0
+  max: 0
 responseTime: 472
 code: 500
 error: Unexpected status 500 Internal Server Error
