@@ -13,11 +13,10 @@
   "state": {
     "status": "up",
     "since": 1790340784572,
-    "lastCheck": 1796236567015,
-    "lastLatency": 472,
-    "lastCode": 500,
-    "lastError": "Unexpected status 500 Internal Server Error",
-    "consecutiveFailures": 1
+    "lastCheck": 1796327933692,
+    "lastLatency": 153,
+    "lastCode": 200,
+    "consecutiveFailures": 0
   },
   "recent": [
     {
@@ -1109,6 +1108,12 @@
       "t": 1796306581535,
       "s": "down",
       "ms": 472
+    },
+    {
+      "t": 1796327933692,
+      "s": "up",
+      "ms": 153,
+      "c": 200
     }
   ],
   "daily": [
@@ -1663,13 +1668,21 @@
       "deg": 0,
       "sum": 472,
       "max": 472
+    },
+    {
+      "d": "2026-12-03",
+      "n": 1,
+      "down": 0,
+      "deg": 0,
+      "sum": 153,
+      "max": 153
     }
   ],
   "uptime": {
-    "day": 0,
-    "week": 0.9444444444444444,
-    "month": 0.9900990099009901,
-    "quarter": 0.9967213114754099
+    "day": 1,
+    "week": 0.9375,
+    "month": 0.9897959183673469,
+    "quarter": 0.9967320261437909
   },
   "latency": {
     "avg": 196,

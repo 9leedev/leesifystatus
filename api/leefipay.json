@@ -11,13 +11,12 @@
   "secure": false,
   "intervalSeconds": 300,
   "state": {
-    "status": "down",
-    "since": 1795808473626,
-    "lastCheck": 1796236565974,
-    "lastLatency": 143,
-    "lastCode": 403,
-    "lastError": "Unexpected status 403 Forbidden",
-    "consecutiveFailures": 14
+    "status": "up",
+    "since": 1796327932921,
+    "lastCheck": 1796327932921,
+    "lastLatency": 125,
+    "lastCode": 200,
+    "consecutiveFailures": 0
   },
   "recent": [
     {
@@ -1109,6 +1108,12 @@
       "t": 1796306581535,
       "s": "down",
       "ms": 143
+    },
+    {
+      "t": 1796327932921,
+      "s": "up",
+      "ms": 125,
+      "c": 200
     }
   ],
   "daily": [
@@ -1663,13 +1668,21 @@
       "deg": 0,
       "sum": 143,
       "max": 143
+    },
+    {
+      "d": "2026-12-03",
+      "n": 1,
+      "down": 0,
+      "deg": 0,
+      "sum": 125,
+      "max": 125
     }
   ],
   "uptime": {
-    "day": 0,
-    "week": 0.2222222222222222,
-    "month": 0.8613861386138614,
-    "quarter": 0.9540983606557377
+    "day": 1,
+    "week": 0.125,
+    "month": 0.8571428571428571,
+    "quarter": 0.954248366013072
   },
   "latency": {
     "avg": 151,
@@ -1685,7 +1698,8 @@
       "severity": "down",
       "reason": "Unexpected status 403 Forbidden",
       "issue": 2,
-      "issueUrl": "https://github.com/9leedev/leesifystatus/issues/2"
+      "issueUrl": "https://github.com/9leedev/leesifystatus/issues/2",
+      "endedAt": 1796327932921
     }
   ]
 }

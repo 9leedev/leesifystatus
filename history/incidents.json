@@ -6,7 +6,8 @@
     "severity": "down",
     "reason": "Unexpected status 403 Forbidden",
     "issue": 2,
-    "issueUrl": "https://github.com/9leedev/leesifystatus/issues/2"
+    "issueUrl": "https://github.com/9leedev/leesifystatus/issues/2",
+    "endedAt": 1796327932921
   },
   {
     "id": "leesify-1791444033266",
