@@ -3,22 +3,22 @@ name: Client Portal
 target: http://client.app.altifysolutions.com
 status: up
 since: 2026-09-25T12:53:04.579Z
-lastUpdated: 2026-12-12T19:31:57.626Z
+lastUpdated: 2026-12-13T08:10:06.212Z
 consecutiveFailures: 0
-consecutiveDegraded: 0
+consecutiveDegraded: 1
 today:
-  d: 2026-12-12
-  n: 2
+  d: 2026-12-13
+  n: 1
   down: 0
-  deg: 0
-  sum: 540
-  max: 273
+  deg: 1
+  sum: 2709
+  max: 2709
 window:
   d: 2026-12-13T07:10:30.404Z
-  n: 0
+  n: 1
   down: 0
-  deg: 0
-  sum: 0
-  max: 0
-responseTime: 273
+  deg: 1
+  sum: 2709
+  max: 2709
+responseTime: 2709
 code: 200
