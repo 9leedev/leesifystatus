@@ -19,7 +19,7 @@ product, git is the database — with a Next.js status site in place of Sapper.
 | 🟩 [Leesify](https://leesify.com) | up | 102 ms | 100.00% | 100.00% | 100.00% | 98.18% | [graph](./graphs/leesify.svg) |
 | 🟩 [Leesify Technologies](http://leesifytechnologies.com) | up | 583 ms | 100.00% | 100.00% | 98.65% | 99.39% | [graph](./graphs/leesifytechnologies.svg) |
 
-_Updated 2026-12-15 08:55 UTC by [the uptime workflow](../../actions/workflows/uptime.yml)._
+_Updated 2026-12-15 19:50 UTC by [the uptime workflow](../../actions/workflows/uptime.yml)._
 <!-- upsite:status:end -->
 
 ---
