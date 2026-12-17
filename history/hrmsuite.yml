@@ -3,22 +3,22 @@ name: HRM Suite
 target: http://hrmsuite.app.altifysolutions.com
 status: up
 since: 2026-09-25T12:53:06.346Z
-lastUpdated: 2026-12-17T20:23:54.265Z
+lastUpdated: 2026-12-17T23:46:15.599Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-17
-  n: 4
+  n: 5
   down: 0
   deg: 0
-  sum: 1119
+  sum: 1389
   max: 303
 window:
   d: 2026-12-17T21:35:53.846Z
-  n: 0
+  n: 1
   down: 0
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 275
+  sum: 270
+  max: 270
+responseTime: 270
 code: 200
