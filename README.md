@@ -11,15 +11,15 @@ product, git is the database — with a Next.js status site in place of Sapper.
 
 | Monitor | Status | Response | 24h | 7d | 30d | 90d | Graph |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🟩 [LeeFi Pay](https://leefipay.com) | up | 146 ms | 100.00% | 100.00% | 81.82% | 95.99% | [graph](./graphs/leefipay.svg) |
-| 🟩 [Leesify App](https://leesifyapp.com) | up | 159 ms | 100.00% | 100.00% | 100.00% | 99.43% | [graph](./graphs/leesifyapp.svg) |
-| 🟩 [Tixvora](https://tixvora.com) | up | 210 ms | 100.00% | 100.00% | 98.70% | 99.71% | [graph](./graphs/tixvora.svg) |
-| 🟩 [Client Portal](http://client.app.altifysolutions.com) | up | 314 ms | 100.00% | 100.00% | 100.00% | 99.71% | [graph](./graphs/client-portal.svg) |
-| 🟩 [HRM Suite](http://hrmsuite.app.altifysolutions.com) | up | 360 ms | 100.00% | 100.00% | 100.00% | 99.43% | [graph](./graphs/hrmsuite.svg) |
-| 🟩 [Leesify](https://leesify.com) | up | 100 ms | 100.00% | 100.00% | 100.00% | 98.28% | [graph](./graphs/leesify.svg) |
-| 🟩 [Leesify Technologies](http://leesifytechnologies.com) | up | 458 ms | 100.00% | 100.00% | 100.00% | 99.43% | [graph](./graphs/leesifytechnologies.svg) |
+| 🟩 [LeeFi Pay](https://leefipay.com) | up | 206 ms | 100.00% | 100.00% | 82.05% | 96.00% | [graph](./graphs/leefipay.svg) |
+| 🟩 [Leesify App](https://leesifyapp.com) | up | 202 ms | 100.00% | 100.00% | 100.00% | 99.43% | [graph](./graphs/leesifyapp.svg) |
+| 🟩 [Tixvora](https://tixvora.com) | up | 209 ms | 100.00% | 100.00% | 98.72% | 99.71% | [graph](./graphs/tixvora.svg) |
+| 🟩 [Client Portal](http://client.app.altifysolutions.com) | up | 410 ms | 100.00% | 100.00% | 100.00% | 99.71% | [graph](./graphs/client-portal.svg) |
+| 🟩 [HRM Suite](http://hrmsuite.app.altifysolutions.com) | up | 385 ms | 100.00% | 100.00% | 100.00% | 99.43% | [graph](./graphs/hrmsuite.svg) |
+| 🟩 [Leesify](https://leesify.com) | up | 96 ms | 100.00% | 100.00% | 100.00% | 98.29% | [graph](./graphs/leesify.svg) |
+| 🟩 [Leesify Technologies](http://leesifytechnologies.com) | up | 490 ms | 100.00% | 100.00% | 100.00% | 99.43% | [graph](./graphs/leesifytechnologies.svg) |
 
-_Updated 2026-12-20 05:38 UTC by [the uptime workflow](../../actions/workflows/uptime.yml)._
+_Updated 2026-12-20 05:40 UTC by [the uptime workflow](../../actions/workflows/uptime.yml)._
 <!-- upsite:status:end -->
 
 ---
