@@ -13,8 +13,8 @@
   "state": {
     "status": "up",
     "since": 1790340784254,
-    "lastCheck": 1797809695647,
-    "lastLatency": 149,
+    "lastCheck": 1797820748815,
+    "lastLatency": 261,
     "lastCode": 200,
     "consecutiveFailures": 0
   },
@@ -1305,9 +1305,9 @@
       "ms": 708
     },
     {
-      "t": 1797809695647,
+      "t": 1797820748815,
       "s": "up",
-      "ms": 149,
+      "ms": 261,
       "c": 200
     }
   ],
@@ -2007,13 +2007,21 @@
       "deg": 0,
       "sum": 1636,
       "max": 708
+    },
+    {
+      "d": "2026-12-21",
+      "n": 1,
+      "down": 0,
+      "deg": 0,
+      "sum": 261,
+      "max": 261
     }
   ],
   "uptime": {
     "day": 1,
     "week": 1,
     "month": 1,
-    "quarter": 0.9943502824858758
+    "quarter": 0.9943661971830986
   },
   "latency": {
     "avg": 249,
