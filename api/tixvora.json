@@ -1321,11 +1321,9 @@
       "ms": 408
     },
     {
-      "t": 1797904206051,
+      "t": 1797914629595,
       "s": "down",
-      "ms": 278,
-      "c": 500,
-      "e": "Unexpected status 500 Internal Server Error"
+      "ms": 278
     }
   ],
   "daily": [
