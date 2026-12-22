@@ -6,7 +6,8 @@
     "severity": "down",
     "reason": "Unexpected status 500 Internal Server Error",
     "issue": 3,
-    "issueUrl": "https://github.com/9leedev/leesifystatus/issues/3"
+    "issueUrl": "https://github.com/9leedev/leesifystatus/issues/3",
+    "endedAt": 1797927166038
   },
   {
     "id": "leefipay-1795808473626",
