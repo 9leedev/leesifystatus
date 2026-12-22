@@ -11,13 +11,13 @@
   "secure": false,
   "intervalSeconds": 300,
   "state": {
-    "status": "up",
-    "since": 1790340784572,
-    "lastCheck": 1797881461085,
-    "lastLatency": 408,
+    "status": "down",
+    "since": 1797904206051,
+    "lastCheck": 1797904206051,
+    "lastLatency": 278,
     "lastCode": 500,
     "lastError": "Unexpected status 500 Internal Server Error",
-    "consecutiveFailures": 1
+    "consecutiveFailures": 2
   },
   "recent": [
     {
@@ -1319,6 +1319,13 @@
       "t": 1797897200955,
       "s": "down",
       "ms": 408
+    },
+    {
+      "t": 1797904206051,
+      "s": "down",
+      "ms": 278,
+      "c": 500,
+      "e": "Unexpected status 500 Internal Server Error"
     }
   ],
   "daily": [
@@ -2025,13 +2032,21 @@
       "deg": 0,
       "sum": 828,
       "max": 408
+    },
+    {
+      "d": "2026-12-22",
+      "n": 1,
+      "down": 1,
+      "deg": 0,
+      "sum": 278,
+      "max": 278
     }
   ],
   "uptime": {
-    "day": 0.6666666666666666,
-    "week": 0.9642857142857143,
-    "month": 0.9753086419753086,
-    "quarter": 0.9943977591036415
+    "day": 0,
+    "week": 0.9285714285714286,
+    "month": 0.9615384615384616,
+    "quarter": 0.9916201117318436
   },
   "latency": {
     "avg": 206,
@@ -2039,5 +2054,15 @@
     "min": 22,
     "max": 9131
   },
-  "incidents": []
+  "incidents": [
+    {
+      "id": "tixvora-1797904206051",
+      "monitorId": "tixvora",
+      "startedAt": 1797904206051,
+      "severity": "down",
+      "reason": "Unexpected status 500 Internal Server Error",
+      "issue": 3,
+      "issueUrl": "https://github.com/9leedev/leesifystatus/issues/3"
+    }
+  ]
 }
