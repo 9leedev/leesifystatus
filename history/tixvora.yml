@@ -3,22 +3,22 @@ name: Tixvora
 target: https://tixvora.com
 status: up
 since: 2026-12-22T08:12:46.038Z
-lastUpdated: 2026-12-24T07:17:57.299Z
+lastUpdated: 2026-12-24T14:57:30.820Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-24
-  n: 2
+  n: 3
   down: 0
   deg: 0
-  sum: 449
+  sum: 591
   max: 242
 window:
   d: 2026-12-24T12:55:09.212Z
-  n: 0
+  n: 1
   down: 0
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 207
+  sum: 142
+  max: 142
+responseTime: 142
 code: 200
