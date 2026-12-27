@@ -3,22 +3,22 @@ name: Leesify App
 target: https://leesifyapp.com
 status: up
 since: 2026-09-25T12:53:04.254Z
-lastUpdated: 2026-12-26T22:08:22.128Z
+lastUpdated: 2026-12-27T01:29:46.399Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
-  d: 2026-12-26
-  n: 5
-  down: 0
-  deg: 0
-  sum: 935
-  max: 346
-window:
-  d: 2026-12-26T21:11:01.409Z
+  d: 2026-12-27
   n: 1
   down: 0
   deg: 0
-  sum: 151
-  max: 151
-responseTime: 151
+  sum: 192
+  max: 192
+window:
+  d: 2026-12-26T21:11:01.409Z
+  n: 2
+  down: 0
+  deg: 0
+  sum: 343
+  max: 192
+responseTime: 192
 code: 200
