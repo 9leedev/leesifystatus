@@ -3,22 +3,22 @@ name: LeeFi Pay
 target: https://leefipay.com
 status: up
 since: 2026-12-03T19:58:52.921Z
-lastUpdated: 2026-12-28T02:50:17.436Z
+lastUpdated: 2026-12-28T10:38:54.388Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-28
+  n: 2
+  down: 0
+  deg: 0
+  sum: 229
+  max: 122
+window:
+  d: 2026-12-28T03:46:36.567Z
   n: 1
   down: 0
   deg: 0
-  sum: 107
-  max: 107
-window:
-  d: 2026-12-28T03:46:36.567Z
-  n: 0
-  down: 0
-  deg: 0
-  sum: 0
-  max: 0
-responseTime: 107
+  sum: 122
+  max: 122
+responseTime: 122
 code: 200
