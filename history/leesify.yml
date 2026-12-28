@@ -3,22 +3,22 @@ name: Leesify
 target: https://leesify.com
 status: up
 since: 2026-10-08T15:13:16.427Z
-lastUpdated: 2026-12-28T10:38:54.044Z
+lastUpdated: 2026-12-28T21:10:20.827Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-28
-  n: 2
+  n: 3
   down: 0
   deg: 0
-  sum: 264
+  sum: 359
   max: 184
 window:
   d: 2026-12-28T15:00:35.173Z
-  n: 0
+  n: 1
   down: 0
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 80
+  sum: 95
+  max: 95
+responseTime: 95
 code: 200
