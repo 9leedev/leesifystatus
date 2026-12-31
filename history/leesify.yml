@@ -14,11 +14,11 @@ today:
   sum: 650
   max: 546
 window:
-  d: 2026-12-31T04:10:18.829Z
-  n: 1
+  d: 2026-12-31T13:37:54.215Z
+  n: 0
   down: 0
   deg: 0
-  sum: 546
-  max: 546
+  sum: 0
+  max: 0
 responseTime: 546
 code: 200
