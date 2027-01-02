@@ -3,22 +3,22 @@ name: Leesify Technologies
 target: http://leesifytechnologies.com
 status: up
 since: 2026-09-25T12:53:06.693Z
-lastUpdated: 2027-01-02T14:34:18.295Z
+lastUpdated: 2027-01-02T19:39:12.557Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2027-01-02
-  n: 3
+  n: 4
   down: 0
   deg: 0
-  sum: 1359
-  max: 477
+  sum: 1863
+  max: 504
 window:
   d: 2027-01-02T12:45:41.227Z
-  n: 1
+  n: 2
   down: 0
   deg: 0
-  sum: 443
-  max: 443
-responseTime: 443
+  sum: 947
+  max: 504
+responseTime: 504
 code: 200
